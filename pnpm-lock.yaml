@@ -237,8 +237,8 @@ importers:
         specifier: ^4.1.5
         version: 4.1.5
       postcss-loader:
-        specifier: ^8.2.1
-        version: 8.2.1(postcss@8.5.32)(typescript@5.9.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.16.3))
+        specifier: ^8.2.2
+        version: 8.2.2(postcss@8.5.32)(typescript@5.9.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.16.3))
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -3185,8 +3185,8 @@ packages:
       yaml:
         optional: true
 
-  postcss-loader@8.2.1:
-    resolution: {integrity: sha512-k98jtRzthjj3f76MYTs9JTpRqV1RaaMhEU0Lpw9OTmQZQdppg4B30VZ74BojuBHt3F4KyubHJoXCMUeM8Bqeow==}
+  postcss-loader@8.2.2:
+    resolution: {integrity: sha512-NMFUxyFeNHdQSnK0wewFwnkYwsjmohSZzGUBTjcxPMJzOOf7BVANeU8rljwkfjuWhZVRSGgCaXwV6YSkfETeyg==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
       '@rspack/core': 0.x || ^1.0.0 || ^2.0.0-0
@@ -6931,7 +6931,7 @@ snapshots:
       jiti: 1.21.7
       postcss: 8.5.32
 
-  postcss-loader@8.2.1(postcss@8.5.32)(typescript@5.9.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.16.3)):
+  postcss-loader@8.2.2(postcss@8.5.32)(typescript@5.9.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.16.3)):
     dependencies:
       cosmiconfig: 9.0.2(typescript@5.9.3)
       jiti: 2.6.1
