@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/chromatic.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
-        - 'chromaui/action@v18.15.2'
+        - 'chromaui/action@v18.15.3'
         - 'pnpm/action-setup@v6.1.1'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v7.0.1'
@@ -21,9 +21,9 @@ dependencies:
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
         owner_id: 44036562
         repo_id: 189476904
-    'chromaui/action@v18.15.2':
-        ref: 'v18.15.2'
-        commit: 'sha1-25d2d37fcbe164dfbf5479a432fbd73d03bae733'
+    'chromaui/action@v18.15.3':
+        ref: 'v18.15.3'
+        commit: 'sha1-0a7067e5ffc663a631b14db505d8a94b26e1bf2f'
         owner_id: 24584319
         repo_id: 213995974
     'pnpm/action-setup@v6.1.1':
