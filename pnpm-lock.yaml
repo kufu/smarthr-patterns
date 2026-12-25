@@ -238,7 +238,7 @@ importers:
         specifier: ^9.39.5
         version: 9.39.5(jiti@1.21.7)(supports-color@10.2.2)
       eslint-config-smarthr:
-        specifier: ^14.23.1
+        specifier: ^14.24.0
         version: 14.24.0(eslint@9.39.5(jiti@1.21.7)(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)
       eslint-plugin-storybook:
         specifier: ^11.0.7
